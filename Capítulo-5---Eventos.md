@@ -1,4 +1,4 @@
-Para poder desarrollar la lógica de nuestra acción, primero es necesario entender los eventos que se producen durante la conversa y cómo interactuar con ellos. Javascript es el lenguaje con el que se implementa la lógica de los eventos. (Es necesario tener un conocimiento medio de Javascript para entender los próximos capítulos).
+Para poder desarrollar la lógica de nuestra acción, primero es necesario entender los eventos que se producen durante la conversación y cómo interactuar con ellos. Javascript es el lenguaje con el que se implementa la lógica de los eventos. (Es necesario tener un conocimiento medio de Javascript para entender los próximos capítulos).
 
 **1. newConversation():** Este evento se produce cuando se inicia una conversación dónde el usuario quiere realizar esta acción.
 
