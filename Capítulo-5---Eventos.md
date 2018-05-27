@@ -14,3 +14,5 @@ El objeto conversación esta formado por los siguientes atributos:
 3. conversation: Hace referencia a la conversación que el Bot mantiene con el usuario. Si se retorna la conversación con el atributo cancel verdadero, se cancela la acción.
 
 ![](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/eventos_1.PNG)
+
+En el [próximo](https://github.com/joseprecio97/ariadna_bot_service/wiki/Cap%C3%ADtulo-6---Sumando-par%C3%A1metros) capítulo aprenderemos a implementar estos eventos en el caso del Bot que se está creando en este tutorial.
