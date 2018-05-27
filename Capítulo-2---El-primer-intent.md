@@ -13,8 +13,8 @@ Las configuraciones que hay que modificar en este fichero son las siguientes:
 
 ![Configuración](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/primer_intent_2.png)
 
-1. Usuario y contraseña de acceso
-2. Sistema operativo sobre el que funciona el servicio web
+1. Usuario y contraseña de acceso.
+2. Sistema operativo sobre el que funciona el servicio web.
 3. Url del servidor.
 
 Hecho esto guardamos los cambios y cerramos el comprimido guardando los cambios y volvemos a arrancar el servicio web 
