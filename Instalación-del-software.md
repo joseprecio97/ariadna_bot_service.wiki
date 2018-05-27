@@ -8,13 +8,14 @@ El código de Ariadna Bot Service está disponible para su descarga en la págin
 
 3. Seguidamente, copiaremos el directorio bot en la misma ubicación dónde hemos copiado el fichero .jar en nuestro servidor web. Quedando la carpeta en el servidor web de la siguiente forma:
 
-[foto]
+![Estructura directorio servidor web](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/install_2.PNG)
 
 4. Arrancaremos el servicio web con el siguiente comando desde el cmd:
 
-[foto]
+![Comando para arrancar el servidor](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/install_3.PNG)
 
 5. Para comprobar que hemos realizado correctamente el despliegue de nuestro servicio web, abriremos un navegador y nos dirigiremos a la url: http://dominioservidor/login o https://dominioservidor/login.
-[foto]
+
+![Formulario login](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/install_4.PNG)
 
 En el siguiente capítulo aprenderemos a crear nuestra primera acción o intent.
