@@ -38,4 +38,4 @@ Para probar nuestra acción, reiniciamos el servicio web y chateamos con el Bot 
 ![](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/parametros_13.PNG)
 
 Llegados a este punto, nuestro Bot es capaz de pedirnos valores pero no le hemos indicado que hacer con ellos.
-Esto lo veremos en el [próximo](https://github.com/joseprecio97/ariadna_bot_service/wiki/Cap%C3%ADtulo-4-Creando-par%C3%A1metros) capítulo.
+Esto lo veremos en el [próximo](https://github.com/joseprecio97/ariadna_bot_service/wiki/Cap%C3%ADtulo-5---Eventos) capítulo.
