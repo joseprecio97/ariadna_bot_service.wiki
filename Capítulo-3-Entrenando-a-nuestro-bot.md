@@ -21,4 +21,4 @@ En el escritorio, tenemos disponible un chat en el que probar el bot
 ![Resultado](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/entrenando_intent_6.png)
 
 Si has llegado hasta aquí enhorabuena, has creado tu primer intent!
-En el próximo capítulo crearemos un intent que nos va pedir dos valores para hacer una suma de ellos!
+En el [próximo](https://github.com/joseprecio97/ariadna_bot_service/wiki/Cap%C3%ADtulo-4-Creando-par%C3%A1metros) capítulo crearemos un intent que nos va pedir dos valores para hacer una suma de ellos!
