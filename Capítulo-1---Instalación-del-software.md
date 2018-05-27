@@ -18,4 +18,4 @@ El código de Ariadna Bot Service está disponible para su descarga en la págin
 
 ![Formulario login](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/install_4.PNG)
 
-En el siguiente capítulo aprenderemos a crear nuestra primera acción o intent.
+En el [siguiente](https://github.com/joseprecio97/ariadna_bot_service/wiki/Cap%C3%ADtulo-2---El-primer-intent) capítulo aprenderemos a crear nuestra primera acción o intent.
