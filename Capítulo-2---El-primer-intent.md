@@ -22,7 +22,7 @@ con el siguiente comando:
 
 ![Reiniciamos el servicio](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/install_3.PNG)
 
-# Primer intent
+# Creando nuestro primer intent
 Si hemos hecho bien los puntos anteriores, tendríamos que poder acceder al portal con los credenciales tutorial/tutorial.
 
 Para acceder al menú de creación de intents, hacemos click sobre intents > crear nuevo intent.
