@@ -2,9 +2,9 @@ Para poder desarrollar la lógica de nuestra acción, primero es necesario enten
 
 **1. newConversation():** Este evento se produce cuando se inicia una conversación dónde el usuario quiere realizar esta acción.
 
-**1. nombreDelParametroSetValue():** Este evento se produce cuando se da valor a un parámetro.
+**2. nombreDelParametroSetValue():** Este evento se produce cuando se da valor a un parámetro.
 
-**3. endConversation(): ** Este evento se produce antes de terminar la conversación.
+**3. endConversation():** Este evento se produce antes de terminar la conversación.
 
 Todos estos eventos reciben cómo parámetro la conversación que hay en curso con el usuario serializada en JSON.
  
