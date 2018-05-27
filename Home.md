@@ -8,5 +8,6 @@ En esta wiki se enseña como crear un bot desde 0.
 
 [Capítulo 2 - El primer intent](https://github.com/joseprecio97/ariadna_bot_service/wiki/Cap%C3%ADtulo-2---El-primer-intent)
 
+[Capítulo 3 - Entrenando a nuestro Bot](https://github.com/joseprecio97/ariadna_bot_service/wiki/Cap%C3%ADtulo-3-Entrenando-a-nuestro-bot)
 
 ![Ariadna Bot Service](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/logo.png)
