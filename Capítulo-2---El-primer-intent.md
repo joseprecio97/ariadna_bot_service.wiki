@@ -34,4 +34,5 @@ En el formulario de creación de un intent escribiremos el nombre y seleccionare
 ![Datos nuevo intent](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/primer_intent_4.png)
 
 Hecho esto, hacemos click sobre guardar y ya tendremos nuestro intent creado!
-En el próximo capitulo enseñaremos a nuestro bot a detectar el intent que acabamos de crear y cómo dar respuesta a él.
+
+En el [https://github.com/joseprecio97/ariadna_bot_service/wiki/Cap%C3%ADtulo-3-Entrenando-a-nuestro-bot](próximo)capitulo enseñaremos a nuestro bot a detectar el intent que acabamos de crear y cómo dar respuesta a él.
