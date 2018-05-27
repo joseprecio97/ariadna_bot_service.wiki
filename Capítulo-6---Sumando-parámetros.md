@@ -16,4 +16,5 @@ Desarrollamos la siguiente función:
 Reiniciamos el servidor y probamos nuestro Bot.
 
 ![](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/suma_3.PNG)
-En el próximo capítulo enseñaremos a nuestro Bot a detectar parámetros de las frases de entrenamiento.
+
+Con todos estos capítulos hemos conseguido crear un Bot conversacional.
