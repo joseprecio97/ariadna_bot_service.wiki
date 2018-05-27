@@ -1,6 +1,7 @@
 Para las siguientes lecciones hemos creado un intent con el que tenemos la intención de realizar una suma.
 
 El intent desde el que partimos es el siguiente. (Puedes volver a consultar los capítulos anteriores si tienes dudas sobre como crear un intent):
+ 
 ![](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/parametros_1.PNG)
 ![](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/parametros_2.PNG)
 ![](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/parametros_3.PNG)
