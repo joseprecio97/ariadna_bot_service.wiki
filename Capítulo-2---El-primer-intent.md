@@ -4,7 +4,7 @@ En el capítulo anterior aprendimos como desplegar nuestro servicio web y compro
 Antes de proceder con la creación de nuestro primer intent, tenemos que configurar el usuario y contraseña que se empleará para acceder al portal de administración de Ariadna Bot Service entre otras configuraciones.
 
 Para ello nos dirigimos al directorio dónde tenemos ubicado nuestro fichero .jar y hacemos botón derecho sobre él.
-Abrimos el comprimido .jar con nuestro programa preferido, en nuestro caso [https://www.7-zip.org/](7-zip).
+Abrimos el comprimido .jar con nuestro programa preferido, en nuestro caso [7-zip](https://www.7-zip.org/).
 
 ![Abrir fichero .jar](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/primer_intent_1.png)
 
