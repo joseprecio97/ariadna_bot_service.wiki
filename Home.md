@@ -12,4 +12,6 @@ En esta wiki se enseña como crear un bot desde 0.
 
 [Capítulo 4 - Creando parámetros](https://github.com/joseprecio97/ariadna_bot_service/wiki/Cap%C3%ADtulo-4-Creando-par%C3%A1metros)
 
+[Capítulo 5 - Eventos](https://github.com/joseprecio97/ariadna_bot_service/wiki/Capitulo-5---Eventos)
+
 ![Ariadna Bot Service](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/logo.png)
