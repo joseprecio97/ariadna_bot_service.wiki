@@ -8,7 +8,7 @@ Abrimos el comprimido .jar con nuestro programa preferido, en nuestro caso [http
 
 ![Abrir fichero .jar](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/primer_intent_1.png)
 
-El fichero de configuración es application.yml se encuentra en el directorio BOOT-INF\classes. Para editarlo podemos hacer click derecho sobre el y abrirlo con nuestro editor de texto preferido.
+El fichero de configuración es application.yml se encuentra en el directorio BOOT-INF\classes. Para editarlo podemos hacer click derecho sobre el y lo abrimos con nuestro editor de texto preferido.
 Las configuraciones que hay que modificar en este fichero son las siguientes:
 
 ![Configuración](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/primer_intent_2.png)
@@ -24,3 +24,14 @@ con el siguiente comando:
 
 # Primer intent
 Si hemos hecho bien los puntos anteriores, tendríamos que poder acceder al portal con los credenciales tutorial/tutorial.
+
+Para acceder al menú de creación de intents, hacemos click sobre intents > crear nuevo intent.
+
+![Abrir el formulario de creación de un intent](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/primer_intent_3.png)
+
+En el formulario de creación de un intent escribiremos el nombre y seleccionaremos los lenguajes para los que se encuentra disponible:
+
+![Datos nuevo intent](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/primer_intent_4.png)
+
+Hecho esto, hacemos click sobre guardar y ya tendremos nuestro intent creado!
+En el próximo capitulo enseñaremos a nuestro bot a detectar el intent que acabamos de crear y cómo dar respuesta a él.
