@@ -3,6 +3,7 @@ Ariadna Bot Service es un proyecto open source, hecho por Josep Recio Lazo, como
 Está programado en Java con Spring Boot cómo framework web.
 
 En esta wiki se enseña como crear un bot desde 0.
+
 [Capitulo 1 - Instalación del software](https://github.com/joseprecio97/ariadna_bot_service/wiki/Instalaci%C3%B3n-del-software)
 
 
