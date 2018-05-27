@@ -9,7 +9,7 @@ Para poder desarrollar la lógica de nuestra acción, primero es necesario enten
 Todos estos eventos reciben cómo parámetro la conversación que hay en curso con el usuario serializada en JSON.
  
 El objeto conversación esta formado por los siguientes atributos:
-1. valid: Indica si el evento es valido. Si se devuelve falso en el evento newConversation(), se cancela la acción; si se devuelve falso en el evento nombreDelParametroSetValue(), se vuelve a pedir el parámetro y si se devuelve falso endConversation(), se indica al usuario que la acción no se ha finalizado correctamente.
+1. valid: Indica si el evento es válido. Si se devuelve falso en el evento newConversation(), se cancela la acción; si se devuelve falso en el evento nombreDelParametroSetValue(), se vuelve a pedir el parámetro y si se devuelve falso endConversation(), se indica al usuario que la acción no se ha finalizado correctamente.
 2. prompts: Se puede sobrescribir el mensaje que el Bot nos muestra por defecto devolviendo un prompt para cada lenguaje en que este soportado el intent.
 3. conversation: Hace referencia a la conversación que el Bot mantiene con el usuario. Si se retorna la conversación con el atributo cancel verdadero, se cancela la acción.
 
