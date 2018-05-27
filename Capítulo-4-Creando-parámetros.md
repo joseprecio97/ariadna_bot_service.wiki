@@ -13,7 +13,7 @@ Desde el portal de administración de Ariadna Bot Service es muy fácil añadir 
 Como hemos dicho al principio del capítulo, vamos a crear una acción que nos sume dos valores. Por lo tanto, los dos parámetros que tenemos que crear son los dos números a sumar.
 Para ello hacemos click sobre parámetros del punto de menú intent.
 
-https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/parametros_4.png
+![](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/parametros_4.png)
 ![](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/parametros_5.PNG)
 
 Si tenemos parámetros requeridos, la acción no se terminará hasta que todos ellos tengan valor. Por lo tanto, tenemos que indicar al Bot cómo pedirnos el valor de ese parámetro.
