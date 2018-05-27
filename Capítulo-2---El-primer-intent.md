@@ -3,12 +3,12 @@ En el capítulo anterior aprendimos como desplegar nuestro servicio web y compro
 
 Antes de proceder con la creación de nuestro primer intent, tenemos que configurar el usuario y contraseña que se empleará para acceder al portal de administración de Ariadna Bot Service entre otras configuraciones.
 
-Para ello nos dirigimos al directorio dónde tenemos ubicado nuestro fichero .jar y hacemos botón derecho sobre él.
+Para ello nos dirigimos al directorio dónde tenemos ubicado nuestro fichero .jar y hacemos click con el botón derecho sobre él.
 Abrimos el comprimido .jar con nuestro programa preferido, en nuestro caso [7-zip](https://www.7-zip.org/).
 
 ![Abrir fichero .jar](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/primer_intent_1.png)
 
-El fichero de configuración es application.yml se encuentra en el directorio BOOT-INF\classes. Para editarlo podemos hacer click derecho sobre el y lo abrimos con nuestro editor de texto preferido.
+El fichero de configuración es application.yml se encuentra en el directorio BOOT-INF\classes. Para editarlo podemos hacer click derecho sobre el y lo abrimos con un editor de texto.
 Las configuraciones que hay que modificar en este fichero son las siguientes:
 
 ![Configuración](https://github.com/joseprecio97/ariadna_bot_service/blob/master/wiki_images/primer_intent_2.png)
