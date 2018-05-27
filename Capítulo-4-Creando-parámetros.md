@@ -8,7 +8,7 @@ El intent desde el que partimos es el siguiente. (Puedes volver a consultar los 
 
 Los parámetros son datos que se necesitan para llevar a cabo la acción que estamos configurando en Ariadna Bot Service.
 Algunos pueden ser o no requeridos, pueden ser cadenas de texto o un número y puede que sean un listado de valores.
-Desde el portal de administración de Ariadna Bot Service es muy fácil añadir parámetros a nuestras acciones. Empezemos...!
+Desde el portal de administración de Ariadna Bot Service es muy fácil añadir parámetros a nuestras acciones. ¡Empecemos!
 
 Como hemos dicho al principio del capítulo, vamos a crear una acción que nos sume dos valores. Por lo tanto, los dos parámetros que tenemos que crear son los dos números a sumar.
 Para ello hacemos click sobre parámetros del punto de menú intent.
